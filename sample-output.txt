@@ -1,0 +1,7 @@
+Which tool tracks file versions locally?
+Correct!
+What is a saved snapshot in Git called?
+Correct!
+Which file introduces a GitHub project?
+Correct!
+Score: 3/3
